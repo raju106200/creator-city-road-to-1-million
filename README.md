@@ -60,7 +60,7 @@ Mobile users can use the on-screen controls.
 
 ## 🌐 Live Demo
 
-[Play Creator City](YOUR_GITHUB_PAGES_URL)
+🎮 [PLAY CREATOR CITY](https://rjcreator-city-road-to-1-million.netlify.app)
 
 ## 👨‍💻 Developer
 
